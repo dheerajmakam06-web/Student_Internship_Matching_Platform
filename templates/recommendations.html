@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Internship Recommendations</title>
+</head>
+<body>
+
+<h1>AI Internship Recommendations</h1>
+
+<table border="1" cellpadding="10">
+
+<tr>
+    <th>Internship</th>
+    <th>Company</th>
+    <th>Required Skills</th>
+    <th>Match Score</th>
+</tr>
+
+{% for internship in internships %}
+
+<tr>
+
+<td>{{ internship['title'] }}</td>
+
+<td>{{ internship['company'] }}</td>
+
+<td>{{ internship['skills'] }}</td>
+
+<td>{{ internship['score'] }}%</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+</body>
+</html>

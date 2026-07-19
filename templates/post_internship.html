@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Post Internship</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<h1>Post Internship</h1>
+
+<form action="/post_internship" method="POST">
+
+    <input type="text" name="title" placeholder="Internship Title" required><br><br>
+
+    <input type="text" name="company" placeholder="Company Name" required><br><br>
+
+    <input type="text" name="location" placeholder="Location" required><br><br>
+
+    <input type="text" name="duration" placeholder="Duration (e.g. 6 Months)" required><br><br>
+
+    <input type="number" name="stipend" placeholder="Stipend" required><br><br>
+
+    <textarea name="skills" placeholder="Required Skills"></textarea><br><br>
+
+    <button type="submit">Post Internship</button>
+
+</form>
+
+</body>
+</html>

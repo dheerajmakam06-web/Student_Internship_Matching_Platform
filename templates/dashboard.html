@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<h1>Welcome {{ student[1] }}</h1>
+<br><br>
+
+<a href="/logout">
+    <button>Logout</button>
+</a>
+
+<h2>Student Dashboard</h2>
+
+<table border="1" cellpadding="10" align="center">
+
+<tr>
+<th>College</th>
+<td>{{ student[4] }}</td>
+</tr>
+
+<tr>
+<th>Branch</th>
+<td>{{ student[5] }}</td>
+</tr>
+
+<tr>
+<th>CGPA</th>
+<td>{{ student[6] }}</td>
+</tr>
+
+<tr>
+<th>Skills</th>
+<td>{{ student[7] }}</td>
+</tr>
+
+</table>
+
+<br><br>
+
+<a href="/internships">
+    <button>View Internships</button>
+</a>
+<br><br>
+
+<a href="/upload_resume">
+    <button>Upload Resume</button>
+</a>
+<br><br>
+
+<a href="/my_applications">
+    <button>My Applications</button>
+</a>
+</body>
+</html>

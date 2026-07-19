@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<h1>Student Internship Matching Platform</h1>
+<h2>Student Registration</h2>
+
+<form action="/register_student" method="POST">
+
+    <input type="text" name="fullname" placeholder="Full Name" required><br><br>
+
+    <input type="email" name="email" placeholder="Email" required><br><br>
+
+    <input type="password" name="password" placeholder="Password" required><br><br>
+
+    <input type="text" name="college" placeholder="College Name" required><br><br>
+
+    <input type="text" name="branch" placeholder="Branch" required><br><br>
+
+    <input type="number" step="0.01" name="cgpa" placeholder="CGPA" required><br><br>
+
+    <textarea name="skills" placeholder="Skills"></textarea><br><br>
+
+    <button type="submit">Register</button>
+
+</form>
+
+</body>
+</html>

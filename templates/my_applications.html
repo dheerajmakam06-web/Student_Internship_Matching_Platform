@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Applications</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<h1>My Internship Applications</h1>
+
+<table border="1" cellpadding="10" align="center">
+
+<tr>
+    <th>Student Name</th>
+    <th>Email</th>
+    <th>Internship</th>
+    <th>Company</th>
+    <th>Status</th>
+</tr>
+
+{% for app in applications %}
+
+<tr>
+    <td>{{ app[1] }}</td>
+    <td>{{ app[2] }}</td>
+    <td>{{ app[3] }}</td>
+    <td>{{ app[4] }}</td>
+    <td>{{ app[5] }}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+<br>
+
+<a href="/student_login">
+    <button>Back</button>
+</a>
+
+</body>
+</html>
