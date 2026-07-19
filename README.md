@@ -81,9 +81,9 @@ Recommended Internships
 
 
  ## Author 
-## Dheeraj nadh makam 
-## lahari konduru
-## lahari gandla
+ Dheeraj nadh Makam 
+ Lahari Konduru
+ Lahari Gandla
 
 
 
