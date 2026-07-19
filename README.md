@@ -60,28 +60,27 @@ The system analyzes student profiles and internship requirements to recommend th
 ---
 
 ## 📂 Project Structure
-Student_Internship_Matching_Platform/
+## Student_Internship_Matching_Platform/
 │
-├── app.py                    # Main Flask application
-├── config.py                 # Configuration settings
-├── requirements.txt          # Python dependencies
-├── database.db               # SQLite database
-├── README.md                 # Project documentation
+├── app.py                   
+├── config.py                 
+├── requirements.txt        
+├── database.db
+├── README.md                 
 │
 ├── models/
 │   ├── __init__.py
-│   ├── student.py            # Student model
-│   ├── company.py            # Company model
-│   ├── internship.py         # Internship model
-│   └── application.py        # Internship application model
-│
+│   ├── student.py           
+│   ├── company.py           
+│   ├── internship.py         
+│   └── application.py       
 ├── routes/
 │   ├── __init__.py
-│   ├── auth.py               # Login & registration routes
-│   ├── student.py            # Student dashboard routes
-│   ├── company.py            # Company dashboard routes
-│   ├── internship.py         # Internship CRUD routes
-│   └── admin.py              # Admin routes (optional)
+│   ├── auth.py              
+│   ├── student.py            
+│   ├── company.py            
+│   ├── internship.py         
+│   └── admin.py              
 │
 ├── templates/
 │   ├── index.html
@@ -150,10 +149,10 @@ Student_Internship_Matching_Platform/
     ├── Flowchart.png
     └── Project_Report.pdf
 
-** Author **
-Dheeraj nadh makam 
-lahari konduru
-lahari gandla
+ ## Author 
+## Dheeraj nadh makam 
+## lahari konduru
+## lahari gandla
 
 
 
