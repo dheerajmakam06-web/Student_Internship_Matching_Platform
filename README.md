@@ -57,97 +57,28 @@ The system analyzes student profiles and internship requirements to recommend th
 - VS Code
 - Git & GitHub
 
----
+## 👨‍💻 Contributors
 
-## 📂 Project Structure
-## Student_Internship_Matching_Platform/
-│
-├── app.py                   
-├── config.py                 
-├── requirements.txt        
-├── database.db
-├── README.md                 
-│
-├── models/
-│   ├── __init__.py
-│   ├── student.py           
-│   ├── company.py           
-│   ├── internship.py         
-│   └── application.py       
-├── routes/
-│   ├── __init__.py
-│   ├── auth.py              
-│   ├── student.py            
-│   ├── company.py            
-│   ├── internship.py         
-│   └── admin.py              
-│
-├── templates/
-│   ├── index.html
-│   ├── login.html
-│   ├── register_student.html
-│   ├── register_company.html
-│   │
-│   ├── student/
-│   │   ├── dashboard.html
-│   │   ├── profile.html
-│   │   ├── internships.html
-│   │   ├── applications.html
-│   │   └── recommendations.html
-│   │
-│   ├── company/
-│   │   ├── dashboard.html
-│   │   ├── post_internship.html
-│   │   ├── manage_internships.html
-│   │   ├── applicants.html
-│   │   └── profile.html
-│   │
-│   └── admin/
-│       ├── dashboard.html
-│       ├── students.html
-│       ├── companies.html
-│       └── internships.html
-│
-├── static/
-│   ├── css/
-│   │   ├── style.css
-│   │   ├── dashboard.css
-│   │   └── login.css
-│   │
-│   ├── js/
-│   │   ├── script.js
-│   │   ├── validation.js
-│   │   └── search.js
-│   │
-│   ├── images/
-│   │   ├── logo.png
-│   │   ├── banner.jpg
-│   │   └── icons/
-│   │
-│   └── uploads/
-│       └── resumes/
-│
-├── database/
-│   ├── create_db.py          
-│   ├── seed_data.py          
-│   └── schema.sql           
-│
-├── utils/
-│   ├── auth.py              
-│   ├── matching.py           
-│   ├── validators.py        
-│   └── file_upload.py        
-│
-├── tests/
-│   ├── test_auth.py
-│   ├── test_student.py
-│   ├── test_company.py
-│   └── test_matching.py
-│
-└── docs/
-    ├── ER_Diagram.png
-    ├── Flowchart.png
-    └── Project_Report.pdf
+Student Internship Matching Platform Team
+
+## Internship Matching Workflow
+ Student Registration
+        |
+        ↓
+Student Profile Creation
+        |
+        ↓
+Skill & Education Analysis
+        |
+        ↓
+Internship Requirement Analysis
+        |
+        ↓
+Matching Algorithm
+        |
+        ↓
+Recommended Internships
+
 
  ## Author 
 ## Dheeraj nadh makam 
